@@ -1,3 +1,7 @@
 Casa => Cursor
 LM => LLM
 Laura => LORA
+cue => Q
+color => QLORA
+Cultura => QLORA
+Bazlama => Base LLama
