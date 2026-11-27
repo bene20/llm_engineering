@@ -1,4 +1,5 @@
 Casa => Cursor
+Curser => Cursor
 LM => LLM
 Laura => LORA
 cue => Q
